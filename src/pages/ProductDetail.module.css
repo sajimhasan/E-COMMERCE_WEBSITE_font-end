@@ -1,0 +1,372 @@
+.main {
+  padding: 2rem 0 4rem;
+  min-height: 80vh;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 4rem 1rem;
+  color: var(--neutral-600, #525252);
+}
+
+.error h1 {
+  font-size: 1.5rem;
+  margin: 0 0 1rem;
+}
+
+.backLink {
+  color: var(--accent, #c2410c);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb {
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+  color: var(--neutral-500, #737373);
+}
+
+.breadcrumb a {
+  color: var(--neutral-600, #525252);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: var(--accent, #c2410c);
+}
+
+.breadcrumbSep {
+  margin: 0 0.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+}
+
+.gallery {
+  position: sticky;
+  top: 6rem;
+}
+
+.imageWrap {
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: var(--neutral-100, #f5f5f5);
+  margin-bottom: 0.75rem;
+}
+
+.mainImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.mainImage.zoom {
+  transform: scale(1.2);
+}
+
+.thumbnails {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.thumb {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  border: 2px solid transparent;
+  padding: 0;
+  cursor: pointer;
+  background: var(--neutral-100, #f5f5f5);
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumbActive {
+  border-color: var(--accent, #c2410c);
+}
+
+.details {
+  min-width: 0;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+  color: var(--neutral-900, #171717);
+}
+
+.category {
+  font-size: 0.9375rem;
+  color: var(--neutral-500, #737373);
+  margin: 0 0 1rem;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.originalPrice {
+  font-size: 1rem;
+  color: var(--neutral-400, #a3a3a3);
+  text-decoration: line-through;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--neutral-900, #171717);
+}
+
+.saleBadge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.5rem;
+  background: var(--accent, #c2410c);
+  color: white;
+  border-radius: 0.25rem;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.star {
+  color: var(--neutral-300, #d4d4d4);
+}
+
+.starFilled {
+  color: #eab308;
+}
+
+.reviewCount {
+  margin-left: 0.5rem;
+  color: var(--neutral-500, #737373);
+}
+
+.description {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--neutral-700, #404040);
+  margin: 0 0 1.5rem;
+}
+
+.optionBlock {
+  margin-bottom: 1.25rem;
+}
+
+.optionLabel {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--neutral-700, #404040);
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.colorRow,
+.sizeRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.colorBtn {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.colorBtn:hover {
+  transform: scale(1.1);
+}
+
+.colorBtnActive {
+  border-color: var(--neutral-900, #171717);
+  transform: scale(1.1);
+}
+
+.sizeBtn {
+  min-width: 2.75rem;
+  height: 2.75rem;
+  padding: 0 0.75rem;
+  font-size: 0.875rem;
+  border: 1px solid var(--neutral-200, #e5e5e5);
+  border-radius: 0.5rem;
+  background: white;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.sizeBtn:hover {
+  border-color: var(--neutral-400, #a3a3a3);
+}
+
+.sizeBtnActive {
+  border-color: var(--accent, #c2410c);
+  background: rgba(194, 65, 12, 0.06);
+  color: var(--accent, #c2410c);
+}
+
+.quantityRow {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  width: fit-content;
+  border: 1px solid var(--neutral-200, #e5e5e5);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.qtyBtn {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: none;
+  background: var(--neutral-50, #fafafa);
+  font-size: 1.125rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.qtyBtn:hover {
+  background: var(--neutral-100, #f5f5f5);
+}
+
+.qtyValue {
+  min-width: 2.5rem;
+  text-align: center;
+  font-weight: 500;
+  font-size: 0.9375rem;
+}
+
+.addToCart {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  background: var(--accent, #c2410c);
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background 0.2s;
+}
+
+.addToCart:hover {
+  background: var(--accent-light, #ea580c);
+}
+
+.reviewsSection,
+.relatedSection {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--neutral-200, #e5e5e5);
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 1.25rem;
+  color: var(--neutral-900, #171717);
+}
+
+.reviewList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.reviewItem {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--neutral-100, #f5f5f5);
+}
+
+.reviewItem:last-child {
+  border-bottom: none;
+}
+
+.reviewMeta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.reviewAuthor {
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+
+.reviewStars {
+  color: #eab308;
+  font-size: 0.875rem;
+}
+
+.reviewDate {
+  font-size: 0.8125rem;
+  color: var(--neutral-500, #737373);
+}
+
+.reviewText {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--neutral-700, #404040);
+  margin: 0;
+}
+
+.relatedGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .relatedGrid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+}

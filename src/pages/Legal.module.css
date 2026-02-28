@@ -1,0 +1,53 @@
+.main {
+  padding: 2rem 0 4rem;
+  min-height: 80vh;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+  color: var(--neutral-900, #171717);
+}
+
+.updated {
+  font-size: 0.875rem;
+  color: var(--neutral-500, #737373);
+  margin: 0 0 1.5rem;
+}
+
+.content {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--neutral-700, #404040);
+}
+
+.content h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 1.5rem 0 0.5rem;
+  color: var(--neutral-900, #171717);
+}
+
+.content p {
+  margin: 0 0 1rem;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 2rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--accent, #c2410c);
+  text-decoration: none;
+}
+
+.back:hover {
+  text-decoration: underline;
+}
